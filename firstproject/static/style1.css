@@ -1,0 +1,27 @@
+form
+{
+width: 40%;
+padding: 5%;
+background-color: lightblue;
+border-radius:20px;
+}
+label
+{
+    font-size: 20px;
+    font-family: 'Gill sans';
+    margin-bottom: 5px;
+}
+
+#success-msg {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+
+    background-color: white;
+    border: 1px solid green;
+    padding: 20px;
+
+    color: green;
+    font-weight: bold;
+}

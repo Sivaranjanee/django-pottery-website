@@ -1,0 +1,179 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="{% static 'style.css' %}">
+</head>
+<body>
+    <div class="king">
+        <img src="/media/pott.jpg" alt="pic" width="100%" height="400px">
+    </div>    
+    <div class="wat">
+        <h2>Pottery Studio</h2>
+    </div>
+    <div class="one">
+        <p>Sample text, Lorem ipsum dolor sit amet consectetur adipisicing elit. Aspernatur consequatur sit </p>
+    </div>
+    <div class="two">
+        <a href="{% url 'register' %}">
+        <button>JOIN TODAY</button>
+        </a>
+    </div>
+    <div class="three">
+        <div class="four">
+            <h3>About Our Studio</h3>
+        </div>
+        <div class="five"></div>
+<div class="six">
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Delectus, nesciunt provident. Asperiores, non optio rem eveniet voluptatum expedita commodi, repudiandae ad molestias omnis dolore, porro sunt quidem perspiciatis ut officiis?</p>
+</div></div>
+<div class="all">
+    <div class="seven">
+        <h3>Registration Open</h3>
+    </div>
+    <div class="eight"></div>
+    <div class="nine">
+        <p>16 Nov 2017. 20 Feb 2018 <br> Two months Session</p>
+    </div>
+    <div class="ten">
+        <a href="{% url 'event' %}">
+        <button>I WANT TO GO</button>
+        </a>
+    </div></div>
+    <div class="eleven">
+        <div class="twleve">
+                <h3>Workshops & <br> Events</h3>
+            </div>
+            <div class="shop"></div>
+            <div class="graph">
+                <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Fugit harum odit aliquam consequuntur quis! Quasi error ad adipisci fuga commodi? Ea sequi ab quod reiciendis illo quasi nulla delectus nobis.</p>
+            </div>
+            <div class="kit">
+                <button>BOOK YOUR SEAT</button>
+            </div></div>
+        </div>
+        <div class="long">
+            <img src="/media/newpot.jpg" alt="pic" width="71%" height="65%">
+        </div>
+        <div class="small">
+            <img src="/media/newpotimg.png" alt="pic" width="56%" height="60%">
+        </div>
+        <div class="can">
+            <div class="big">
+                <h3>Studio <br>Membership</h3>
+        </div>
+        <div class="qau"></div>
+<div class="high">
+    <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Sapiente aliquam doloribus repudiandae culpa neque odio, velit, fuga ullam at, expedita cumque! Hic quasi unde quae aperiam voluptates reiciendis maxime laudantium.</p>
+</div>
+<div class="jun">
+    <button>BECOME A MEMBER</button>
+</div>
+</div>
+<div class="pink">
+    <div class="put">
+        <h3>Art For Sale</h3>
+    </div>
+    <div class="set"></div>
+    <div class="lit">
+        <p>Sample text. Lorem ipsum dolor sit amet consectetur adipisicing elit. Aliquid doloribus amet ea sequi deserunt qui fuga.</p>
+    </div>
+    <div class="fifteen">
+    <img src="/media/tcup.jpg" alt="pic" width="28%"></div>
+    <div class="sixteen">
+    <img src="/media/tpoy.jpg" alt="pic" width="42%"></div>
+    <div class="seventeen">
+    <img src="/media/brwncup.jpg"alt="pic" width="98%"></div>
+    <div class="lett">
+        <h3>Product Name</h3>
+        <p>$ 48</p>
+    </div>
+        <div class="inc">
+            <h3>Product Name</h3>
+            <p>$ 48</p>
+        </div>
+        <div class="got">
+            <h3>Product Name</h3>
+            <p>$ 48</p>
+        </div>
+        <div class="yet">
+            <a href="{% url 'products' %}">
+           <button>MICPR Products</button>
+        </a>
+        </div></div>
+        <div class="end">
+            <img src="/media/potmakee.jpg.png" alt="pic" width="108%" height="500px">
+            <div class="eag">
+                    <div class="tile">
+                        <h2>From Our Students</h2>
+                        <div class="paper"></div>
+                        <div class="high">
+                            <img src="/media/doublequote (1).jpg" alt="pic" width="5%" height="50px">
+                        </div>
+                        <div class="twin">
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolores facilis iure ea fugiat labore iusto, corrupti dolorem accusamus error pariatur sed sapiente, quod minima nisi numquam. Non magnam autem alias?<br>-Rakib Hasan</p></div>
+                </div></div>
+                <div class="over">
+                    <div class="alover">
+                        <h3>Subscribe to Our Newsletter</h3>
+                    </div>
+                    <div class="cntrl"></div>
+                    <div class="pover">
+                        <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Laudantium do lore illo sunt inventore <br>deserunt facere, possimus consectetur temporibus aliquid sint soluta illum veritatis voluptatem.<br> Cum ipsam eos veniam minima corrupti.</p>
+                    </div>
+                    <!-- <div class="box">
+                        <input type="text" name="user" id="user" placeholder="Enter you email">
+                        <label for="user"></label>
+            </div>
+            <div class="bover">
+                <button>Subscribe</button>
+            </div> -->
+            {% if msg %}
+            <div id="success-message"
+                style="background:rgb(0, 255, 72);
+                       color:red;
+                       font-size:20px;
+                       padding:5px;
+                       border:2px solid rgb(189, 19, 152);">
+                {{ msg }}
+            </div>
+            {% endif %}
+            <form method="POST" action="{% url 'subscribe' %}">
+                {% csrf_token %}
+
+                <div class="box">
+                    <input
+                    type="email"
+                    name="email"
+                    id="email"
+                    placeholder="Enter your email"
+                    required>
+                </div>
+
+    <div class="bover">
+        <button type="submit">Subscribe</button>
+        </div>
+    </form>
+    </div></div>    
+ 
+<script>
+window.addEventListener("load", function() {
+
+    var msg = document.getElementById("success-message");
+
+    console.log(msg);
+
+    if (msg) {
+        setTimeout(function() {
+            msg.style.display = "none";
+        }, 60000);   // 1 minute
+    }
+
+});
+</script>
+
+</body>
+</html>

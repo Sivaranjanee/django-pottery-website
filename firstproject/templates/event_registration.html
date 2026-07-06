@@ -1,0 +1,51 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="{% static 'styleevent.css' %}">
+</head>
+<body>
+    <!-- <div style="display:flex; gap:30px; align-items:flex-start;"> -->
+    <div class="evt">
+    <h1>Pottery Workshop Registration</h1>
+    <p>Fill out the form below to join our pottery event.</p>
+    <p>Join our creative pottery workshops and learn from experienced artists.</p>
+<form method="POST">
+
+    {% csrf_token %}
+
+    <label>Full Name</label>
+    <input type="text" name="name" required><br><br>
+
+    <label>Email</label>
+    <input type="email" name="email" required><br><br>
+
+    <label>Mobile Number</label>
+    <input type="text" name="mobile" required><br><br>
+
+    <label>Select Workshop</label>
+    <select name="workshop">
+        <option>Clay Modelling</option>
+        <option>Pot Painting</option>
+        <option>Ceramic Art</option>
+    </select><br><br><br>
+
+    <button type="submit">
+        Register Now
+    </button>
+
+</form>
+<div class="workshop-info">
+    <p><strong>Workshop Duration:</strong> 2 Hours</p>
+    <p><strong>Location:</strong> Pottery Studio</p>
+    <p><strong>Seats Available:</strong> Limited</p>
+</div></div>
+<div style="width:50%;">
+        <img src="/media/event.jpg"
+             style="width:100%; height:350px; object-fit:cover; border-radius:10px;">
+</div>
+</body>
+</html>

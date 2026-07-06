@@ -1,0 +1,38 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="{% static 'style1.css' %}">
+</head>
+<body>
+    {% if message %}
+    <div id="success-msg">{{ message }}</div>
+
+    <script>
+        setTimeout(function() {
+            document.getElementById("success-msg").style.display = "none";
+        }, 2000);
+    </script>
+    {% endif %}
+    
+    <form action="" method="post">
+        {% csrf_token %}
+        <label for ="user">Name:</label>
+        <input type ="text" name="name" id="user" placeholder="Enter your name:" required><br><br><br>
+        <label for ="num">Mobile</label>
+        <input type ="text" name="mobile" id="num" maxlength="10"><br><br><br>
+        <label for ="mail">Email</label> 
+        <input type="email" name="email" id="mail" value="@gmail.com"><br><br><br>
+        <label for ="psw">Password</label>
+        <input type="password" id="psw" name="password"><br><br><br>
+        <input type = "radio" name="gender" id="male" value="male">
+        <label for ="male">Male</label><br>
+        <input type ="radio" name="gender" id="female" value="female">
+        <label for = "female">Female</label><br><br><br><br>
+        <button type ="submit">Register</button>
+    </form>
+</body>
+</html>
